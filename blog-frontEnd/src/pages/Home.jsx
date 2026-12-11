@@ -71,18 +71,20 @@ export default function Home() {
   return (
     <>
       <section className="hero-section">
-        <div className="hero-grain" />
+        <div className="hero-art" aria-hidden="true">
+          <div className="journal-cover">
+            <div className="journal-cover-meta"><span>FIELDNOTES</span><span>VOL. 01</span></div>
+            <div className="journal-cover-rule" />
+            <p className="journal-cover-title">A little more<br /><em>attention.</em></p>
+            <div className="journal-cover-lines"><span /><span /><span /></div>
+            <span className="journal-cover-mark">F.</span>
+          </div>
+        </div>
         <div className="hero-copy">
           <div className="eyebrow"><span className="eyebrow-line" /> A journal for curious minds</div>
           <h1>Stories for the<br /><em>in-between</em> moments.</h1>
           <p>Ideas worth sitting with. Notes from people who notice the little things and make something of them.</p>
           <div className="hero-actions"><a className="button button-ink" href="#journal">Explore the journal <ArrowDown size={16} /></a><span className="hero-caption"><Sparkles size={15} /> Thoughtful reads, no noise.</span></div>
-        </div>
-        <div className="hero-art" aria-hidden="true">
-          <div className="hero-stamp">A small<br />independent<br /><strong>journal</strong></div>
-          <div className="hero-sun" />
-          <div className="hero-landscape"><span /><span /><span /></div>
-          <div className="hero-art-label">VOL. 01 <i /> EST. FOR THE CURIOUS</div>
         </div>
         <div className="hero-bottom"><span>Take a breath. Find a thought.</span><span>Scroll to explore <ArrowDown size={13} /></span></div>
       </section>
