@@ -2,7 +2,11 @@ import axios from 'axios'
 
 // Use /api through Vite's development proxy locally. Production deployments
 // should set VITE_API_BASE_URL to the separately hosted Django API URL.
-const baseURL = import.meta.env.VITE_API_BASE_URL || '/api'
+const baseURL = import.meta.env.VITE_API_BASE_URL || (
+  import.meta.env.PROD
+    ? 'https://rabs-blog-api.onrender.com/api'
+    : '/api'
+)
 
 const api = axios.create({
   baseURL: baseURL.replace(/\/$/, ''),

@@ -7,8 +7,8 @@ export default function ConfirmDialog({ title, message, confirmLabel = 'Delete s
         <span className="dialog-icon"><AlertTriangle size={21} /></span>
         <h2 id="confirm-title">{title}</h2><p>{message}</p>
         <div className="dialog-actions">
-          <button className="button button-quiet" onClick={onCancel} disabled={busy}>Keep it</button>
-          <button className="button button-danger" onClick={onConfirm} disabled={busy}>{busy && <LoaderCircle className="spin" size={16} />}{confirmLabel}</button>
+          <button type="button" className="button button-quiet" onClick={onCancel} disabled={busy}>Keep it</button>
+          <button type="button" className="button button-danger" onClick={onConfirm} disabled={busy}>{busy && <LoaderCircle className="spin" size={16} />}{confirmLabel}</button>
         </div>
       </section>
     </div>
